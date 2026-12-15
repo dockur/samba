@@ -25,7 +25,7 @@ user_exists() {
     local pdb_output
 
     pdb_output=$(pdbedit -s "$cfg" -L)
-    printf '%s\n' "$pdb_output" | cut -d: -f1 | grep -Fxq "$username"
+    grep -Fxq "$username" < <(printf '%s\n' "$pdb_output" | cut -d: -f1)
 }
 
 # This function checks for the existence of a specified Samba user and group. If the user does not exist, 
