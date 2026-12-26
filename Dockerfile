@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-FROM alpine:edge
+FROM alpine:3.25
 
 RUN <<EOF
   set -eu
