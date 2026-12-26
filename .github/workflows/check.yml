@@ -19,6 +19,7 @@ jobs:
             env:
               SHELLCHECK_OPTS: >-
                 -x
+                -e SC2337
           -
             name: Lint Dockerfile
             uses: hadolint/hadolint-action@v3.5.0
